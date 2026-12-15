@@ -13,6 +13,7 @@ app.use('/api/v1',router)
 
 mongoose.connect(dbUrl).then(state=>{
     if(state.connection.readyState===1){
+        console.log('DB Connected')
         app.listen(8080,(error)=>{
             if(error){
                 console.log(error);

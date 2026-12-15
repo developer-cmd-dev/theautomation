@@ -50,7 +50,7 @@ async function main() {
 
 
 
-main()
+
 
 
 async function dbConnection() {
