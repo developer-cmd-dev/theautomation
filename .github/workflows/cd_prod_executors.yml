@@ -1,8 +1,9 @@
 name: CD_DOCKER_IMAGE (executors) (production)
 
 on:
-  push:
-   branches: [production]
+  # push:
+  #  branches: [production]
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
